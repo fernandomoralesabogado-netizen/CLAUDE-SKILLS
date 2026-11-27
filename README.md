@@ -23,6 +23,7 @@ Colección personal de skills de diseño para Claude Code, Cursor, Codex y otras
 | `extract-design-system` | Genera design.md, design-guidelines.md y design-components.md desde referencias. | albertzhangz10/design-system-skill |
 | `awesome-design` | Catálogo de 68 presets DESIGN.md con el estilo de productos conocidos (Linear, Vercel, Notion…). | VoltAgent/awesome-claude-design |
 | `graphify` | Convierte un código base en un grafo de conocimiento consultable. | Graphify-Labs/graphify |
+| `hyperframes` (y 15 skills relacionadas) | Crea, edita y renderiza video a partir de HTML: explainers, títulos, subtítulos, gráficas, presentaciones y conversión desde Remotion. | heygen-com/hyperframes |
 
 ## Notas por skill
 
@@ -30,6 +31,8 @@ Colección personal de skills de diseño para Claude Code, Cursor, Codex y otras
 - **ui-ux-pro-max**: incluye un script de búsqueda en Python (`scripts/search.py`) que se ejecuta con la ruta completa de la skill; requiere Python 3.
 - **vercel-web-design-guidelines** y **web-design-guidelines**: son dos skills distintas con nombres parecidos. La primera usa las reglas de Vercel; la segunda viene de la colección de lotfb86.
 - **awesome-design**: es un catálogo. Los `DESIGN.md` reales están alojados en `getdesign.md` y se descargan bajo demanda (requiere red). El listado completo está en `.claude/skills/awesome-design/reference/catalog.md`.
+
+- **hyperframes**: el paquete instala `hyperframes`, `hyperframes-cli`, `hyperframes-registry`, `media-use`, `slideshow`, `style-sampling`, `reverse-any-video`, `remotion-to-hyperframes`, `figma` y siete bloques visuales (`canopy-part-title`, `code-slice-hero`, `cuboid-carousel`, `frost-sequence-camera-orbit`, `glass-shard-title`, `orbit-card`, `wireframe-portal-title`). Es software libre (Apache 2.0). Requiere Node.js 22 o superior; el CLI se ejecuta con `npx hyperframes` sin instalación previa. Las funciones de voz, avatar y video generado de `media-use` usan la API de HeyGen (de pago); todo lo demás funciona con herramientas locales gratuitas.
 
 ## Licencias
 
