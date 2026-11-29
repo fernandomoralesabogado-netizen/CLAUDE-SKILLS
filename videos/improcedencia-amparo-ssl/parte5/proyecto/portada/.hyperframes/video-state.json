@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "historyId": "eb272048-3434-40ad-b213-3144372fd1e7",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "index.html": {
+      "hash": "a1355c3768ef8b24fba195bfaf184ebb0626bb1dc9c9af8fa3dfd20d410d5af3",
+      "content": "/root/.cache/hyperframes/history/eb272048-3434-40ad-b213-3144372fd1e7/blobs/a1/a1355c3768ef8b24fba195bfaf184ebb0626bb1dc9c9af8fa3dfd20d410d5af3"
+    },
+    "logo-barra.png": {
+      "hash": "9a19197f684e602def61ba7d14f9725ccfa0234f79e972cf3c913527cb7c4ed8",
+      "content": "/root/.cache/hyperframes/history/eb272048-3434-40ad-b213-3144372fd1e7/blobs/9a/9a19197f684e602def61ba7d14f9725ccfa0234f79e972cf3c913527cb7c4ed8"
+    },
+    "logo-vertical.png": {
+      "hash": "8d1d75e6be67384f677d7c6217e86465b9040408b063d62658809db4254afe58",
+      "content": "/root/.cache/hyperframes/history/eb272048-3434-40ad-b213-3144372fd1e7/blobs/8d/8d1d75e6be67384f677d7c6217e86465b9040408b063d62658809db4254afe58"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "64ebfe79-3ec8-4339-8b90-db1a096b8f8a-0"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "64ebfe79-3ec8-4339-8b90-db1a096b8f8a-0",
+        "image": "/tmp/claude-0/-home-user-CLAUDE-SKILLS/781af232-765a-5955-b982-91178fc02688/scratchpad/port5/frame-00-at-0.5s.png",
+        "time": 0.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795967762141,
+        "contentHash": "b609871e695c86886eb06af2436a97dde763b303e35e5017d5528ef44227b5fa",
+        "revision": null,
+        "inputFingerprint": "d81958a2717f33f98ac4172ecb4c484e7e45752760ea84ad2a67f938be75a77c",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  }
+}
