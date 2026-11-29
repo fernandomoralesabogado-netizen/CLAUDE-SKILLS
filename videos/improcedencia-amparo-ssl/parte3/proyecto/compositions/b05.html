@@ -1,0 +1,17 @@
+<template id="b05-template">
+<div data-composition-id="b05" data-width="1080" data-height="1920" class="bloque">
+<div class="zd"><div class="tarjeta"><div><span class="tag" id="b05-tag">Qué significa para ti</span></div>
+<h1 id="b05-h1"><span class="w">Guarda</span> <span class="w">el</span> <span class="w">documento</span> <span class="w">de</span> <span class="w">la</span> <span class="w">autoridad:</span></h1><h2 id="b05-h2"><span class="sub" id="b05-sub"></span>eso es lo que combates.</h2></div></div>
+<div class="ze"><div class="lbl"><span class="tag" id="b05-elbl">Cada caso es distinto</span></div><div id="b05-a0" style="position:absolute;left:110px;top:150px;width:220px;text-align:center"><svg width="170" height="210" viewBox="0 0 170 210"><circle cx="85" cy="52" r="40" fill="#91D8F7"/><path d="M15 205 Q15 110 85 110 Q155 110 155 205 Z" fill="#91D8F7"/></svg><div class="rot" style="position:relative;width:260px;margin-left:-20px;margin-top:10px">Tú</div></div><div id="b05-a1" style="position:absolute;left:590px;top:150px;width:220px;text-align:center"><svg width="170" height="210" viewBox="0 0 170 210"><circle cx="85" cy="52" r="40" fill="#111111"/><path d="M15 205 Q15 110 85 110 Q155 110 155 205 Z" fill="#111111"/></svg><div class="rot" style="position:relative;width:260px;margin-left:-20px;margin-top:10px">Autoridad</div></div><svg style="position:absolute;left:330px;top:240px" width="270" height="60" viewBox="0 0 270 60"><path id="b05-fl" d="M4 30 L240 30" stroke="#111111" stroke-width="8" stroke-linecap="round" fill="none" stroke-dasharray="260" stroke-dashoffset="260"/><path id="b05-flp" d="M226 12 L256 30 L226 48" stroke="#111111" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0"/></svg><div class="rot" id="b05-acc" style="left:300px;width:330px;top:150px;font-size:28px;color:#E72A7C">Amparo o denuncia</div><div class="texto" id="b05-txt">Contra el acto, no contra la ley</div></div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<script>
+(function(){
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.from("#b05-tag",{x:-70,opacity:0,duration:.35,ease:"expo.out"},.12);tl.from("#b05-h1 .w",{y:70,opacity:0,duration:.45,ease:"power4.out",stagger:.085},0.25);tl.from("#b05-h2",{scale:1.25,opacity:0,duration:.5,ease:"back.out(2)",transformOrigin:"0% 50%"},2.05);tl.to("#b05-sub",{scaleX:1,duration:.45,ease:"power2.out"},2.25);
+tl.from("#b05-elbl",{x:-60,opacity:0,duration:.3,ease:"expo.out"},.15);tl.from("#b05-a0",{x:-90,opacity:0,duration:.45,ease:"power3.out"},0.36);tl.from("#b05-a1",{scale:.6,opacity:0,duration:.45,ease:"back.out(1.6)",transformOrigin:"50% 100%"},2.92);tl.to("#b05-fl",{strokeDashoffset:0,duration:.5,ease:"power2.inOut"},4.59);tl.to("#b05-flp",{opacity:1,duration:.15},5.04);tl.from("#b05-acc",{y:20,opacity:0,duration:.4,ease:"sine.out"},4.69);tl.from("#b05-txt",{y:40,opacity:0,duration:.45,ease:"back.out(1.4)"},6.26);
+window.__timelines["b05"] = tl;
+})();
+</script>
+</div>
+</template>

@@ -1,0 +1,17 @@
+<template id="b03-template">
+<div data-composition-id="b03" data-width="1080" data-height="1920" class="bloque">
+<div class="zd"><div class="tarjeta"><div><span class="tag" id="b03-tag">Alcance</span></div>
+<h1 id="b03-h1"><span class="w">Abarca</span> <span class="w">todo</span> <span class="w">lo</span> <span class="w">que</span> <span class="w">pasa</span></h1><h2 id="b03-h2"><span class="sub" id="b03-sub"></span>en ese juicio.</h2></div><div class="firma" id="b03-firma"><b>SCJN, Primera Sala, Recurso de Reclamación 125/2003, 11 jun. 2003</b><br>Ponente: Min. Juan N. Silva Meza</div></div>
+<div class="ze"><div class="lbl"><span class="tag" id="b03-elbl">Todo el juicio</span></div><div id="b03-cand" style="position:absolute;left:325px;top:80px;width:280px;height:400px"><svg id="b03-arco" style="position:absolute;left:0;top:0" width="280" height="240" viewBox="0 0 280 240"><path d="M70 230 L70 110 A70 70 0 0 1 210 110 L210 230" stroke="#111111" stroke-width="30" fill="none"/></svg><div style="position:absolute;left:0;top:170px;width:280px;height:220px;background:#E72A7C;border-radius:18px"></div><div style="position:absolute;left:122px;top:240px;width:36px;height:70px;border-radius:18px;background:#111111"></div><div class="onda" id="b03-onda" style="left:120px;top:260px;border-color:#91D8F7"></div></div><div class="texto" id="b03-txt">Sentencia, suspensión, trámites y lo posterior</div></div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<script>
+(function(){
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.from("#b03-tag",{x:-70,opacity:0,duration:.35,ease:"expo.out"},.12);tl.from("#b03-h1 .w",{y:70,opacity:0,duration:.45,ease:"power4.out",stagger:.085},0.25);tl.from("#b03-h2",{scale:1.25,opacity:0,duration:.5,ease:"back.out(2)",transformOrigin:"0% 50%"},2.33);tl.to("#b03-sub",{scaleX:1,duration:.45,ease:"power2.out"},2.53);tl.from("#b03-firma",{x:36,opacity:0,duration:.45,ease:"power2.out"},.7);
+tl.from("#b03-elbl",{x:-60,opacity:0,duration:.3,ease:"expo.out"},.15);tl.from("#b03-cand",{y:80,opacity:0,duration:.5,ease:"power3.out"},.25);tl.fromTo("#b03-arco",{y:-70},{y:0,duration:.2,ease:"power4.in"},7.07);tl.fromTo("#b03-onda",{scale:.5,opacity:.9},{scale:9,opacity:0,duration:.6,ease:"expo.out"},7.27);tl.from("#b03-txt",{y:40,opacity:0,duration:.45,ease:"back.out(1.4)"},9.17);
+window.__timelines["b03"] = tl;
+})();
+</script>
+</div>
+</template>

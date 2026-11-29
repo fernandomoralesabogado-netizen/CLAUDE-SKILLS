@@ -1,0 +1,17 @@
+<template id="b03-template">
+<div data-composition-id="b03" data-width="1080" data-height="1920" class="bloque">
+<div class="zd"><div class="tarjeta"><div><span class="tag" id="b03-tag">Dos caminos</span></div>
+<h1 id="b03-h1"><span class="w">Ataca</span> <span class="w">el</span> <span class="w">acto</span> <span class="w">que</span> <span class="w">te</span> <span class="w">la</span> <span class="w">aplicó.</span></h1><h2 id="b03-h2"><span class="sub" id="b03-sub"></span>Tú eliges la vía.</h2></div><div class="firma" id="b03-firma"><b>SCJN, Primera Sala, RI 47/2023, 28 jun. 2023 · Pleno, CC 136/2022, 29 jun. 2023</b><br>Ponentes: Min. Arturo Zaldívar Lelo de Larrea (RI 47/2023) y Min. Luis María Aguilar Morales (CC 136/2022)</div></div>
+<div class="ze"><div class="lbl"><span class="tag" id="b03-elbl">Contra el acto</span></div><div class="caja" id="b03-p0" style="left:60px;top:160px;width:300px;height:150px">Denuncia ante juez federal</div><div class="caja" id="b03-p1" style="left:560px;top:160px;width:320px;height:150px">Amparo contra el acto</div><svg style="position:absolute;left:370px;top:205px" width="192" height="60" viewBox="0 0 192 60"><path id="b03-fl" d="M4 30 L162 30" stroke="#111111" stroke-width="8" stroke-linecap="round" fill="none" stroke-dasharray="182" stroke-dashoffset="182"/><path id="b03-flp" d="M148 12 L178 30 L148 48" stroke="#111111" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0"/></svg><div class="rot" id="b03-acc" style="left:330px;width:260px;top:90px;font-size:26px;color:#E72A7C">o bien</div><div class="pill" id="b03-est" style="left:600px;top:338px">Tú eliges</div></div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<script>
+(function(){
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.from("#b03-tag",{x:-70,opacity:0,duration:.35,ease:"expo.out"},.12);tl.from("#b03-h1 .w",{y:70,opacity:0,duration:.45,ease:"power4.out",stagger:.085},0.25);tl.from("#b03-h2",{scale:1.25,opacity:0,duration:.5,ease:"back.out(2)",transformOrigin:"0% 50%"},16.20);tl.to("#b03-sub",{scaleX:1,duration:.45,ease:"power2.out"},16.40);tl.from("#b03-firma",{x:36,opacity:0,duration:.45,ease:"power2.out"},.7);
+tl.from("#b03-elbl",{x:-60,opacity:0,duration:.3,ease:"expo.out"},.15);tl.from("#b03-p0",{x:-100,opacity:0,duration:.45,ease:"expo.out"},6.32);tl.to("#b03-fl",{strokeDashoffset:0,duration:.5,ease:"power2.inOut"},11.56);tl.to("#b03-flp",{opacity:1,duration:.15},12.01);tl.from("#b03-acc",{y:20,opacity:0,duration:.4,ease:"sine.out"},11.66);tl.from("#b03-p1",{scale:.7,opacity:0,duration:.5,ease:"back.out(1.5)"},12.34);tl.to("#b03-p1",{borderColor:"#E72A7C",duration:.4,ease:"power2.out"},12.74);tl.from("#b03-est",{scale:.4,opacity:0,duration:.4,ease:"back.out(2)"},16.40);
+window.__timelines["b03"] = tl;
+})();
+</script>
+</div>
+</template>

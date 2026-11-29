@@ -55,7 +55,7 @@ body {{ width:1080px; height:1920px; overflow:hidden; background:{FON}; }}
 .tarjeta h2 {{ font-weight:800; font-size:64px; line-height:1.1; color:{MAG}; position:relative; isolation:isolate; align-self:flex-start; }}
 .tarjeta h2 .sub {{ position:absolute; left:-6px; right:-6px; bottom:4px; height:24px; background:{AZ}; opacity:.6; z-index:-1; transform:scaleX(0); transform-origin:left center; }}
 .lbl {{ position:absolute; top:26px; left:50px; }}
-.texto {{ position:absolute; left:50px; width:830px; top:560px; text-align:center; font-weight:800; font-size:48px; line-height:1.12; color:{NEG}; }}
+.texto {{ position:absolute; left:50px; width:830px; top:500px; text-align:center; font-weight:800; font-size:48px; line-height:1.12; color:{NEG}; }}
 .rot {{ position:absolute; text-align:center; font-weight:700; font-size:30px; line-height:1.15; color:{NEG}; }}
 .card {{ position:absolute; background:#fff; box-shadow:0 14px 30px rgba(17,17,17,.12); }}
 .card .hd {{ height:64px; }}

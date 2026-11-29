@@ -1,0 +1,17 @@
+<template id="b04-template">
+<div data-composition-id="b04" data-width="1080" data-height="1920" class="bloque">
+<div class="zd"><div class="tarjeta"><div><span class="tag" id="b04-tag">Para ti</span></div>
+<h1 id="b04-h1"><span class="w">¿Ignoraron</span> <span class="w">tu</span> <span class="w">denuncia</span> <span class="w">de</span> <span class="w">juicio</span> <span class="w">político?</span></h1><h2 id="b04-h2"><span class="sub" id="b04-sub"></span>Puedes pedir amparo.</h2></div><div class="firma" id="b04-firma"><b>SCJN, Pleno, Contradicción de Tesis 364/2012, 1 oct. 2013</b><br>Ponente: Min. Sergio A. Valls Hernández</div></div>
+<div class="ze"><div class="lbl"><span class="tag" id="b04-elbl">Tu denuncia</span></div><div id="b04-a0" style="position:absolute;left:110px;top:150px;width:220px;text-align:center"><svg width="170" height="210" viewBox="0 0 170 210"><circle cx="85" cy="52" r="40" fill="#91D8F7"/><path d="M15 205 Q15 110 85 110 Q155 110 155 205 Z" fill="#91D8F7"/></svg><div class="rot" style="position:relative;width:260px;margin-left:-20px;margin-top:10px">Tú</div></div><div id="b04-a1" style="position:absolute;left:590px;top:150px;width:220px;text-align:center"><svg width="170" height="210" viewBox="0 0 170 210"><circle cx="85" cy="52" r="40" fill="#111111"/><path d="M15 205 Q15 110 85 110 Q155 110 155 205 Z" fill="#111111"/></svg><div class="rot" style="position:relative;width:260px;margin-left:-20px;margin-top:10px">Congreso</div></div><div class="pill" id="b04-m1" style="left:610px;top:96px">La ignora</div><svg style="position:absolute;left:330px;top:240px" width="270" height="60" viewBox="0 0 270 60"><path id="b04-fl" d="M4 30 L240 30" stroke="#111111" stroke-width="8" stroke-linecap="round" fill="none" stroke-dasharray="260" stroke-dashoffset="260"/><path id="b04-flp" d="M226 12 L256 30 L226 48" stroke="#111111" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0"/></svg><div class="rot" id="b04-acc" style="left:300px;width:330px;top:150px;font-size:28px;color:#E72A7C">Denuncia</div><div class="texto" id="b04-txt">No es una decisión soberana</div></div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<script>
+(function(){
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.from("#b04-tag",{x:-70,opacity:0,duration:.35,ease:"expo.out"},.12);tl.from("#b04-h1 .w",{y:70,opacity:0,duration:.45,ease:"power4.out",stagger:.085},0.25);tl.from("#b04-h2",{scale:1.25,opacity:0,duration:.5,ease:"back.out(2)",transformOrigin:"0% 50%"},7.13);tl.to("#b04-sub",{scaleX:1,duration:.45,ease:"power2.out"},7.33);tl.from("#b04-firma",{x:36,opacity:0,duration:.45,ease:"power2.out"},.7);
+tl.from("#b04-elbl",{x:-60,opacity:0,duration:.3,ease:"expo.out"},.15);tl.from("#b04-a0",{x:-90,opacity:0,duration:.45,ease:"power3.out"},1.34);tl.from("#b04-a1",{scale:.6,opacity:0,duration:.45,ease:"back.out(1.6)",transformOrigin:"50% 100%"},2.72);tl.from("#b04-m1",{y:-30,scale:.5,opacity:0,duration:.35,ease:"back.out(2.2)"},3.39);tl.to("#b04-fl",{strokeDashoffset:0,duration:.5,ease:"power2.inOut"},4.23);tl.to("#b04-flp",{opacity:1,duration:.15},4.68);tl.from("#b04-acc",{y:20,opacity:0,duration:.4,ease:"sine.out"},4.33);tl.from("#b04-txt",{y:40,opacity:0,duration:.45,ease:"back.out(1.4)"},10.74);
+window.__timelines["b04"] = tl;
+})();
+</script>
+</div>
+</template>

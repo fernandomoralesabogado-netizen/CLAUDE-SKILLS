@@ -52,7 +52,7 @@ def trozos(txt, maxc=66):
         if (w[-1] in ".?;" and len(cur) >= 30) or (w[-1] in ",:" and len(cur) >= 38):
             res.append(cur); cur = ""
     if cur:
-        if res and len(cur) < 18 and len(res[-1]) + len(cur) + 1 <= maxc + 2: res[-1] += " " + cur
+        if res and len(cur) < 18 and len(res[-1]) + len(cur) + 1 <= maxc: res[-1] += " " + cur
         else: res.append(cur)
     if len(res) > 1 and len(res[-1]) < 28 and res[-2][-1] not in ".?!":
         a_, b_ = res[-2].split(), res[-1].split()

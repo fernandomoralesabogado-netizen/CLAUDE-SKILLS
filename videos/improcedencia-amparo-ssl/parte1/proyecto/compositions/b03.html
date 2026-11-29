@@ -1,0 +1,17 @@
+<template id="b03-template">
+<div data-composition-id="b03" data-width="1080" data-height="1920" class="bloque">
+<div class="zd"><div class="tarjeta"><div><span class="tag" id="b03-tag">Lo que dijo la Corte</span></div>
+<h1 id="b03-h1"><span class="w">Un</span> <span class="w">poder</span> <span class="w">no</span> <span class="w">se</span> <span class="w">mete</span> <span class="w">en</span> <span class="w">las</span> <span class="w">decisiones</span> <span class="w">de</span> <span class="w">otro.</span></h1></div><div class="firma" id="b03-firma"><b>SCJN, Segunda Sala, Queja 3/2016, 23 nov. 2016 · AR 614/2006 · CT 70/2010</b><br>Ponente: Min. Javier Laynez Potisek (QUE 3/2016)</div></div>
+<div class="ze"><div class="lbl"><span class="tag" id="b03-elbl">Elección de la CNDH</span></div><div class="caja" id="b03-p0" style="left:60px;top:160px;width:300px;height:150px">Convocatoria</div><div class="caja" id="b03-p1" style="left:560px;top:160px;width:320px;height:150px">Voto final</div><svg style="position:absolute;left:370px;top:205px" width="192" height="60" viewBox="0 0 192 60"><path id="b03-fl" d="M4 30 L162 30" stroke="#111111" stroke-width="8" stroke-linecap="round" fill="none" stroke-dasharray="182" stroke-dashoffset="182"/><path id="b03-flp" d="M148 12 L178 30 L148 48" stroke="#111111" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0"/></svg><div class="rot" id="b03-acc" style="left:330px;width:260px;top:90px;font-size:26px;color:#E72A7C">Todo el proceso</div><div class="pill" id="b03-est" style="left:600px;top:338px">Sin amparo</div></div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<script>
+(function(){
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.from("#b03-tag",{x:-70,opacity:0,duration:.35,ease:"expo.out"},.12);tl.from("#b03-h1 .w",{y:70,opacity:0,duration:.45,ease:"power4.out",stagger:.085},0.25);tl.from("#b03-firma",{x:36,opacity:0,duration:.45,ease:"power2.out"},.7);
+tl.from("#b03-elbl",{x:-60,opacity:0,duration:.3,ease:"expo.out"},.15);tl.from("#b03-p0",{x:-100,opacity:0,duration:.45,ease:"expo.out"},9.93);tl.to("#b03-fl",{strokeDashoffset:0,duration:.5,ease:"power2.inOut"},11.91);tl.to("#b03-flp",{opacity:1,duration:.15},12.36);tl.from("#b03-acc",{y:20,opacity:0,duration:.4,ease:"sine.out"},12.01);tl.from("#b03-p1",{scale:.7,opacity:0,duration:.5,ease:"back.out(1.5)"},13.05);tl.to("#b03-p1",{borderColor:"#E72A7C",duration:.4,ease:"power2.out"},13.45);tl.from("#b03-est",{scale:.4,opacity:0,duration:.4,ease:"back.out(2)"},13.33);
+window.__timelines["b03"] = tl;
+})();
+</script>
+</div>
+</template>

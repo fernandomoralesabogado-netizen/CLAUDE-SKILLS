@@ -1,0 +1,7 @@
+﻿n,final_inicio_s,final_fin_s,tipo_audio,documento,fuente,escena,motivo
+1,0.4,7.79,narracion_titular,tarjeta: Ganaste tu amparo y otra vez te perjudican.,,actores,Gancho: acto dictado en cumplimiento de una sentencia de amparo
+2,8.59,25.43,narracion_titular,"tarjeta: Si la autoridad quedó libre para decidir,","SCJN, Segunda Sala, CT 41/2006-SS, 19 may. 2006 · CT 40/2012, 8 ago. 2012",balanza,"CT 41/2006: no es improcedencia manifiesta; revisar efectos y libertad de jurisdicción. CT 40/2012: lo reiterado, inoperante"
+3,26.23,36.4,narracion_titular,tarjeta: Te aplicaron una ley que nunca pudiste impugnar:,"SCJN, Pleno, Amparo en Revisión 2827/1997, 21 oct. 1999",actores,AR 2827/1997: no se actualiza si en el primer juicio no hubo oportunidad de impugnar las normas (ej. tercero perjudicado)
+4,37.2,46.58,narracion_titular,"tarjeta: Si te perjudica la propia Ley de Amparo,","SCJN, Pleno, Recurso de Reclamación 130/2011, 26 ene. 2012",instancias,RR 130/2011: la inconstitucionalidad de la Ley de Amparo aplicada en el juicio se plantea en revisión
+5,47.38,57.14,narracion_titular,tarjeta: ¿Volvieron a decidir en tu contra?,,actores,Qué significa para la persona; cada caso es distinto; cierre de la serie
+6,58.04,62.04,sin_voz,cierre,,cierre,"Cierre de marca de 4 s, sin voz: mensaje, logo y dominio fijos hasta el final"

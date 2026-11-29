@@ -1,0 +1,7 @@
+﻿n,final_inicio_s,final_fin_s,tipo_audio,documento,fuente,escena,motivo
+1,0.4,7.99,narracion_titular,tarjeta: Te aplicaron una ley que la Corte ya anuló.,,resolucion,"Gancho: declaratoria general y aplicación posterior (art. 61, fr. VIII; art. 210)"
+2,8.79,16.38,narracion_titular,tarjeta: No ataques la ley:,"Ley de Amparo, art. 61, fr. VIII (texto vigente, DOF 16-10-2025)",firmeza,Fracción VIII: improcedencia contra normas con declaratoria general
+3,17.18,34.0,narracion_titular,tarjeta: Ataca el acto que te la aplicó.,"SCJN, Primera Sala, RI 47/2023, 28 jun. 2023 · Pleno, CC 136/2022, 29 jun. 2023",instancias,"RI 47/2023: denuncia por incumplimiento (art. 210). CC 136/2022: también amparo indirecto, a elección de la persona"
+4,34.8,45.68,narracion_titular,tarjeta: Con el amparo puedes pedir,"SCJN, Pleno, Contradicción de Criterios 136/2022, 29 jun. 2023",balanza,CC 136/2022: igualdad; la suspensión debe estar disponible también contra actos fundados en normas invalidadas
+5,46.48,55.69,narracion_titular,tarjeta: Guarda el documento de la autoridad:,,actores,Qué significa para la persona; cada caso es distinto; puente a la Parte 4
+6,56.59,60.59,sin_voz,cierre,,cierre,"Cierre de marca de 4 s, sin voz: mensaje, logo y dominio fijos hasta el final"

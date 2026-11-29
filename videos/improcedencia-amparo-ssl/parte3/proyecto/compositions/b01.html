@@ -1,0 +1,20 @@
+<template id="b01-template">
+<div data-composition-id="b01" data-width="1080" data-height="1920" class="bloque">
+<div class="zd"><div class="tarjeta"><div><span class="tag" id="b01-tag">Parte 3 de 5 · Art. 61, fr. VIII</span></div>
+<h1 id="b01-h1"><span class="w">Te</span> <span class="w">aplicaron</span> <span class="w">una</span> <span class="w">ley</span> <span class="w">que</span> <span class="w">la</span> <span class="w">Corte</span> <span class="w">ya</span> <span class="w">anuló.</span></h1><h2 id="b01-h2"><span class="sub" id="b01-sub"></span>¿Qué haces?</h2></div></div>
+<div class="ze"><div class="lbl"><span class="tag" id="b01-elbl">Lo que pasó</span></div><div id="b01-juz" style="position:absolute;left:80px;top:170px"><svg width="240" height="200" viewBox="0 0 220 180"><polygon points="110,8 210,58 10,58" fill="#fff" stroke="#111111" stroke-width="6" stroke-linejoin="round"/>
+<rect x="10" y="58" width="200" height="12" fill="#E72A7C"/><rect x="24" y="78" width="20" height="70" fill="#fff" stroke="#111111" stroke-width="5"/>
+<rect x="72" y="78" width="20" height="70" fill="#fff" stroke="#111111" stroke-width="5"/><rect x="120" y="78" width="20" height="70" fill="#fff" stroke="#111111" stroke-width="5"/>
+<rect x="168" y="78" width="20" height="70" fill="#fff" stroke="#111111" stroke-width="5"/><rect x="4" y="150" width="212" height="22" fill="#111111"/></svg><div class="rot" style="left:-20px;width:280px;top:210px">Suprema Corte</div></div><div class="card" id="b01-pap" style="left:420px;top:110px;width:320px;height:390px;border-top:14px solid #91D8F7;padding:26px"><div style="font-weight:800;font-size:32px;color:#111111">La ley</div><div style="height:12px;background:#dfe4e8;border-radius:6px;margin-top:20px;width:100%"></div><div style="height:12px;background:#dfe4e8;border-radius:6px;margin-top:20px;width:82%"></div><div style="height:12px;background:#dfe4e8;border-radius:6px;margin-top:20px;width:100%"></div><div style="height:12px;background:#dfe4e8;border-radius:6px;margin-top:20px;width:64%"></div><div style="height:12px;background:#dfe4e8;border-radius:6px;margin-top:20px;width:90%"></div><div style="height:12px;background:#dfe4e8;border-radius:6px;margin-top:20px;width:70%"></div><div class="onda" id="b01-onda" style="left:140px;top:200px"></div><div class="sello" data-layout-allow-overflow id="b01-sello" style="left:18px;top:170px">INVÁLIDA</div></div><div class="texto" id="b01-txt">Y aun así te la aplican</div></div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<script>
+(function(){
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.from("#b01-h1 .w:not(:nth-child(-n+2))",{y:70,opacity:0,duration:.45,ease:"power4.out",stagger:.085},0.05);tl.from("#b01-h2",{scale:1.25,opacity:0,duration:.5,ease:"back.out(2)",transformOrigin:"0% 50%"},7.35);tl.to("#b01-sub",{scaleX:1,duration:.45,ease:"power2.out"},7.55);
+tl.from("#b01-juz",{scale:.7,opacity:0,duration:.5,ease:"back.out(1.4)",transformOrigin:"50% 100%"},.25);tl.from("#b01-pap",{y:130,rotation:5,opacity:0,duration:.55,ease:"power3.out"},.5);tl.from("#b01-sello",{scale:2.6,opacity:0,duration:.28,ease:"power4.in"},1.64);tl.fromTo("#b01-onda",{scale:.5,opacity:.8},{scale:9,opacity:0,duration:.6,ease:"expo.out"},1.92);tl.fromTo("#b01-pap",{x:0},{x:6,duration:.05,ease:"none",yoyo:true,repeat:3},1.92);tl.from("#b01-txt",{y:40,opacity:0,duration:.45,ease:"back.out(1.4)"},6.53);
+window.__timelines["b01"] = tl;
+})();
+</script>
+</div>
+</template>

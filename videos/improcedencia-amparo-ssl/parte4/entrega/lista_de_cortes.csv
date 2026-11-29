@@ -1,0 +1,7 @@
+﻿n,final_inicio_s,final_fin_s,tipo_audio,documento,fuente,escena,motivo
+1,0.4,7.74,narracion_titular,tarjeta: ¿Amparo contra el juez que te negó el amparo?,,actores,"Gancho: problema de la persona (art. 61, fr. IX)"
+2,8.54,21.99,narracion_titular,"tarjeta: Si se permitiera,","SCJN, Primera Sala, AR 1289/1998, 2 dic. 1998 · Segunda Sala, AR 905/1999, 18 may. 2001",instancias,AR 1289/1998: límite a la cadena impugnativa. AR 905/1999: eficacia de la cosa juzgada
+3,22.79,32.24,narracion_titular,tarjeta: Abarca todo lo que pasa,"SCJN, Primera Sala, Recurso de Reclamación 125/2003, 11 jun. 2003",firmeza,"RR 125/2003: todas las resoluciones del juicio de amparo, con independencia del cuaderno o momento"
+4,33.04,46.4,narracion_titular,tarjeta: Para corregir al juez:,"SCJN, Segunda Sala, Amparo Directo en Revisión 6179/2014, 13 may. 2015",instancias,ADR 6179/2014: la fracción IX es compatible con el derecho de acceso a la justicia
+5,47.2,56.54,narracion_titular,tarjeta: ¿No estás de acuerdo con el juez?,,actores,Qué significa para la persona; cada caso es distinto; puente a la Parte 5
+6,57.44,61.44,sin_voz,cierre,,cierre,"Cierre de marca de 4 s, sin voz: mensaje, logo y dominio fijos hasta el final"

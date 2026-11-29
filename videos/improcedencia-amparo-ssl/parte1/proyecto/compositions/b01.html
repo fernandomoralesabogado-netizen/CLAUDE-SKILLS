@@ -1,0 +1,17 @@
+<template id="b01-template">
+<div data-composition-id="b01" data-width="1080" data-height="1920" class="bloque">
+<div class="zd"><div class="tarjeta"><div><span class="tag" id="b01-tag">Parte 1 de 5 · Art. 61, fr. VII</span></div>
+<h1 id="b01-h1"><span class="w">¿Puedes</span> <span class="w">demandar</span> <span class="w">a</span> <span class="w">quien</span> <span class="w">eligió</span> <span class="w">el</span> <span class="w">Senado?</span></h1><h2 id="b01-h2"><span class="sub" id="b01-sub"></span>Aquí no hay amparo.</h2></div></div>
+<div class="ze"><div class="lbl"><span class="tag" id="b01-elbl">Lo que pasó</span></div><div id="b01-a0" style="position:absolute;left:110px;top:150px;width:220px;text-align:center"><svg width="170" height="210" viewBox="0 0 170 210"><circle cx="85" cy="52" r="40" fill="#111111"/><path d="M15 205 Q15 110 85 110 Q155 110 155 205 Z" fill="#111111"/></svg><div class="rot" style="position:relative;width:260px;margin-left:-20px;margin-top:10px">Senado</div></div><div id="b01-a1" style="position:absolute;left:590px;top:150px;width:220px;text-align:center"><svg width="170" height="210" viewBox="0 0 170 210"><circle cx="85" cy="52" r="40" fill="#91D8F7"/><path d="M15 205 Q15 110 85 110 Q155 110 155 205 Z" fill="#91D8F7"/></svg><div class="rot" style="position:relative;width:260px;margin-left:-20px;margin-top:10px">Tú</div></div><svg style="position:absolute;left:330px;top:240px" width="270" height="60" viewBox="0 0 270 60"><path id="b01-fl" d="M4 30 L240 30" stroke="#111111" stroke-width="8" stroke-linecap="round" fill="none" stroke-dasharray="260" stroke-dashoffset="260"/><path id="b01-flp" d="M226 12 L256 30 L226 48" stroke="#111111" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0"/></svg><div class="rot" id="b01-acc" style="left:300px;width:330px;top:150px;font-size:28px;color:#E72A7C">Elige a quien preside la CNDH</div><div class="texto" id="b01-txt">¿Un juez puede revisarlo?</div></div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<script>
+(function(){
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.from("#b01-h1 .w:not(:nth-child(-n+2))",{y:70,opacity:0,duration:.45,ease:"power4.out",stagger:.085},0.05);tl.from("#b01-h2",{scale:1.25,opacity:0,duration:.5,ease:"back.out(2)",transformOrigin:"0% 50%"},6.60);tl.to("#b01-sub",{scaleX:1,duration:.45,ease:"power2.out"},6.80);
+tl.from("#b01-a0",{x:-90,opacity:0,duration:.45,ease:"power3.out"},0.39);tl.from("#b01-a1",{scale:.6,opacity:0,duration:.45,ease:"back.out(1.6)",transformOrigin:"50% 100%"},6.09);tl.to("#b01-fl",{strokeDashoffset:0,duration:.5,ease:"power2.inOut"},1.54);tl.to("#b01-flp",{opacity:1,duration:.15},1.99);tl.from("#b01-acc",{y:20,opacity:0,duration:.4,ease:"sine.out"},1.64);tl.from("#b01-txt",{y:40,opacity:0,duration:.45,ease:"back.out(1.4)"},4.96);
+window.__timelines["b01"] = tl;
+})();
+</script>
+</div>
+</template>
