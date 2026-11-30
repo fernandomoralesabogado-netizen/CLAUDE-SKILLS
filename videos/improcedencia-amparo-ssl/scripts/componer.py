@@ -452,7 +452,7 @@ open(os.path.join(PR, "portada", "index.html"), "w", encoding="utf-8").write(f''
 <body><div id="raiz" data-composition-id="portada" data-start="0" data-duration="1" data-width="1080" data-height="1920">
 <div class="bar"><img src="logo-barra.png" width="387" height="80" alt=""><span>sslabogados.com</span></div>
 <div class="port"><div><span class="tag" style="font-size:40px;padding:12px 28px">{H(P["etiqueta"])}</span></div>
-<h1>{H(P["titulo"])}</h1><h2><i></i>{H(P["destacado"])}</h2><div class="raya"></div><p>{H(P["subtitulo"])}</p>
+<h1>{H(P["titulo"])}</h1><h2 style="font-size:{78 if len(P["destacado"]) <= 18 else 64}px"><i></i>{H(P["destacado"])}</h2><div class="raya"></div><p>{H(P["subtitulo"])}</p>
 <img src="logo-vertical.png" width="440" alt="" style="margin-top:auto;align-self:flex-start"></div>
 </div>
 <script>window.__timelines = window.__timelines || {{}}; const tl = gsap.timeline({{ paused: true }}); tl.set("#raiz",{{opacity:1}},0); window.__timelines["portada"] = tl;</script>
